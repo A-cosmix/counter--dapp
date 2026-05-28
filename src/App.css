@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #111827, #1e293b);
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 24px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 12px 0;
+  font-size: 34px;
+}
+
+.subtitle {
+  color: #cbd5e1;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.wallet-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.address {
+  margin-top: 12px;
+  color: #93c5fd;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.counter-box {
+  margin: 28px 0;
+  padding: 24px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.75);
+}
+
+.counter-box p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.counter-box h2 {
+  margin: 10px 0 0;
+  font-size: 56px;
+}
+
+.buttons {
+  display: grid;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #334155;
+  color: white;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.buttons button:nth-child(1) {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.buttons button:nth-child(2) {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.buttons button:nth-child(3) {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
