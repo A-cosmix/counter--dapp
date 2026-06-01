@@ -1,63 +1,154 @@
+import "./App.css";
+
 function App() {
   return (
-    <div style={{
-      minHeight: "100vh",
-      background: "#0f172a",
-      color: "white",
-      padding: "40px",
-      fontFamily: "Arial"
-    }}>
-      
-      <h1 style={{
-        fontSize: "48px",
-        marginBottom: "10px"
-      }}>
-        🚀 Web3 AI Scout
-      </h1>
+    <div>
 
-      <p style={{
-        color: "#94a3b8",
-        marginBottom: "40px"
-      }}>
-        Discover and analyze Web3 projects using AI
-      </p>
+      {/* NAVBAR */}
 
-      <div style={{
-        display: "grid",
-        gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
-        gap: "20px"
-      }}>
+      <nav className="navbar">
+        <h2 className="logo">HONGERY SPOT</h2>
 
-        <div style={{
-          background: "#1e293b",
-          padding: "20px",
-          borderRadius: "20px"
-        }}>
-          <h2>🔥 Total Projects</h2>
-          <h1>128</h1>
+        <div className="nav-links">
+         <a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      {/* HERO SECTION */}
+
+      <section id="home" className="hero">
+
+        <div className="hero-text">
+          <h1>Premium Pure Veg Fast Food</h1>
+
+          <p>
+            Taste luxury with fresh ingredients and premium flavours.
+          </p>
+
+          <a href="#menu">
+<button>View Menu</button>
+</a>
+          <a href="https://wa.me/919876543210" target="_blank">
+<button className="gold-btn">Order Now</button>
+</a>
         </div>
 
-        <div style={{
-          background: "#1e293b",
-          padding: "20px",
-          borderRadius: "20px"
-        }}>
-          <h2>🧠 AI Analyzed</h2>
-          <h1>92</h1>
+      </section>
+
+      {/* MENU SECTION */}
+
+      <section id="menu" className="menu">
+
+        <h2>Popular Menu</h2>
+
+        <div className="menu-container">
+
+          <div className="card">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800"
+              alt="burger"
+            />
+            <h3>Veg Burger</h3>
+            <p>₹129</p>
+            <button>Order</button>
+          </div>
+
+          <div className="card">
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800"
+              alt="pizza"
+            />
+            <h3>Cheese Pizza</h3>
+            <p>₹199</p>
+            <button>Order</button>
+          </div>
+
+          <div className="card">
+            <img
+              src="https://images.unsplash.com/photo-1576107232684-1279f390859f?q=80&w=800"
+              alt="fries"
+            />
+            <h3>Peri Fries</h3>
+            <p>₹99</p>
+            <button>Order</button>
+          </div>
+
         </div>
 
-        <div style={{
-          background: "#1e293b",
-          padding: "20px",
-          borderRadius: "20px"
-        }}>
-          <h2>⚡ Trending</h2>
-          <h1>24</h1>
-        </div>
+      </section>
 
-      </div>
-    </div>
-  );
+{/* ABOUT SECTION */}
+<section id="about" className="about">
+  <h2>About Us</h2>
+  <p>
+    We serve premium quality fast food with fresh ingredients and
+    amazing taste. Our mission is to make every meal delicious.
+  </p>
+</section>
+<section className="reviews">
+<h2>Customer Reviews</h2>
+
+<div className="review-container">
+
+<div className="review-card">
+<h3>★★★★★</h3>
+<p>Best burger and premium taste!</p>
+<h4>- Rahul</h4>
+</div>
+
+<div className="review-card">
+<h3>★★★★★</h3>
+<p>Amazing food and quick delivery.</p>
+<h4>- Priya</h4>
+</div>
+
+<div className="review-card">
+<h3>★★★★★</h3>
+<p>Luxury vibe and delicious meals.</p>
+<h4>- Aman</h4>
+</div>
+
+</div>
+</section>
+{/* GALLERY SECTION */}
+
+<section id="gallery" className="gallery">
+  <h2>Food Gallery</h2>
+
+  <div className="gallery-container">
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="food1" />
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="food2" />
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="food3" />
+  </div>
+</section>
+  {/* CONTACT SECTION */}
+<section id="contact" className="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Delhi, India</p>
+  <p>📞 +91 9876543210</p>
+  <p>📧 hongeryspot@gmail.com</p>
+</section>
+<a
+href="https://wa.me/919876543210"
+className="whatsapp"
+target="_blank"
+>
+💬
+</a>
+{/* FOOTER */}
+<footer className="footer">
+  <h3>Hungery Spot</h3>
+  <p>Premium Veg Fast Food</p>
+  <p>📍 Delhi | 📞 +91 9876543210</p>
+  <p>© 2025 Hungery Spot. All rights reserved.</p>
+</footer>
+
+</div>
+);
 }
 
 export default App;
