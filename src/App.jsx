@@ -7,7 +7,7 @@ function App() {
       {/* NAVBAR */}
 
       <nav className="navbar">
-        <h2 className="logo">HONGERY SPOT</h2>
+        <h2 className="logo">HUNGERY SPOT</h2>
 
         <div className="nav-links">
          <a href="#home">Home</a>
@@ -32,7 +32,7 @@ function App() {
           <a href="#menu">
 <button>View Menu</button>
 </a>
-          <a href="https://wa.me/919876543210" target="_blank">
+<a href="https://wa.me/919876543210?text=Hi%20I%20want%20to%20order%20from%20Hungry%20Spot" target="_blank">
 <button className="gold-btn">Order Now</button>
 </a>
         </div>
@@ -129,7 +129,7 @@ function App() {
 <section id="contact" className="contact">
   <h2>Contact Us</h2>
   <p>📍 Delhi, India</p>
-  <p>📞 +91 9876543210</p>
+  <p>📞 +91 8273432601</p>
   <p>📧 hongeryspot@gmail.com</p>
 </section>
 <a
@@ -143,8 +143,12 @@ target="_blank"
 <footer className="footer">
   <h3>Hungery Spot</h3>
   <p>Premium Veg Fast Food</p>
-  <p>📍 Delhi | 📞 +91 9876543210</p>
+  <p>📍 Delhi | 📞 +91 8273432601</p>
   <p>© 2025 Hungery Spot. All rights reserved.</p>
+
+  <p className="demo-note">
+  ⚠ Demo Website Only – Contact number, address and details are not real.
+</p>
 </footer>
 
 </div>
