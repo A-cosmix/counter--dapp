@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: system-ui;
+      background: linear-gradient(135deg, #ffe5d9, #ffd6c2);
+      text-align: center;
+      padding: 30px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      width: 320px;
+      margin: auto;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h2>📊 Focus Dashboard</h2>
+    <p id="sessions"></p>
+    <p id="streak"></p>
+    <p id="score"></p>
+  </div>
+
+  <script>
+    chrome.storage.local.get(["sessions","streak","score"], (data) => {
+      document.getElementById("sessions").textContent = "Sessions: " + (data.sessions || 0);
+      document.getElementById("streak").textContent = "Streak: " + (data.streak || 0);
+      document.getElementById("score").textContent = "Score: " + (data.score || 0);
+    });
+  </script>
+</body>
+</html>
